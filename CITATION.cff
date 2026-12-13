@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite its final archived release and the associated MWCI article."
+type: software
+title: "Exact and feasibility-preserving reduction rules for the weighted minimum connectivity inference problem: reproducibility package"
+version: "1.0.1"
+authors:
+  - family-names: Dar
+    given-names: Muhammad Abid
+    affiliation: University of Gujrat
+  - family-names: Firdous
+    given-names: Sadia
+keywords:
+  - MWCI
+  - exact preprocessing
+  - constraint generation
+  - benchmark instances
+license: MIT
+abstract: "Code and synthetic benchmarks, archived measurements, table and figure reproduction scripts, and verified original-file provenance for the MWCI computational study. Data and figures have the separate license in DATA_LICENSE.md."
